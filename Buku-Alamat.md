@@ -68,6 +68,7 @@ Setiap melakukan pengecekan pada localhost, pastikan proses pada CMD sukses. Jik
 ![10](https://user-images.githubusercontent.com/62317429/79836324-dadb6100-8364-11ea-8594-1cb7212391c9.png)
 
 8. Membuat Card daftar alamat 
+
 digunakan untuk menampilkan data alamat. Komponen yang digunakan adalah Card, List, Icon, dan Button.
 
 •	Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
@@ -120,7 +121,9 @@ Cek localhost, tampilannya akan seperti gambar dibawah
 ![24](https://user-images.githubusercontent.com/62317429/79836373-ea5aaa00-8364-11ea-8186-1634b9918c66.png)
 
 10. Dialog Detail Alamat
+
 Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
+
 •	Buat komponen baru dengan menuliskan perintah ng generate component detail-alamat pada cmd
 ![25](https://user-images.githubusercontent.com/62317429/79836376-ec246d80-8364-11ea-802f-6eb9344d9545.png)
 
@@ -175,18 +178,22 @@ Klik bagian list, kemudian pilih delete, sehingga akan muncul seperti gambar dib
 ![39](https://user-images.githubusercontent.com/62317429/79836409-f3e41200-8364-11ea-87d3-93c3dca4e06c.png)
 
 11. Membuat Dialog Edit Data
+
 Dialog edit data para prinsipnya sama dengan dialog membuat data baru. Oleh sebab itu kita akan memanfaatkan desain UI membuat data baru untuk keperluan edit data. Langkah teknis untuk melakukan hal tersebut akan kita bahas secara spesifik pada bagian edit data. Oleh sebab itu, menu EDIT pada list alamat akan kita kerjakan pada tahap selanjutnya.
 
 12. Komunikasi Angular dengan Server
+
 Angular merupakan framework yang berorientasi pada perangkat klien seperti browser. Aplikasi angular dapat berjalan tanpa server, meskipun dapat juga berjalan pada server. Namun jika aplikasi yang kita buat memerlukan kemampuan untuk penyimpanan data secara online maka data-data tersebut harus tersedia pada server.
 Angular menyediakan modul agar aplikasi dapat berkomunikasi dengan server melalui HTTP. Kali ini kita akan membuat koneksi sederhana antara aplikasi Angular dengan server yang akan kita buat menggunakan PHP.
 
 13. Membuat API menggunakan Codeigniter
+
 Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api.
 Buka terlebih dahulu https://github.com/faridsurya/restapi_codeigniter3
 ![40](https://user-images.githubusercontent.com/62317429/79836412-f47ca880-8364-11ea-8546-b0b7a60f2c61.png)
 
 Kemudian download file dengan cara klik clone or download pada sisi kanan atas
+
 Kemudian klik download zip
 ![41](https://user-images.githubusercontent.com/62317429/79836415-f5153f00-8364-11ea-8d8b-d232fe137933.png)
 
@@ -232,6 +239,7 @@ SESUDAH
 ![52](https://user-images.githubusercontent.com/62317429/79836996-a916ca00-8365-11ea-8531-74b6bd7dad05.png)
 
 14.  Menampilkan Data Server
+
 Pertama, Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat, kemudian buatlah table dengan nama alamat, kemudian row 8 lakukan seperti gambar dibawah ini
 ![53](https://user-images.githubusercontent.com/62317429/79837002-aae08d80-8365-11ea-9b6f-2f32a82d4bef.png)
 
@@ -289,6 +297,7 @@ Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu 
 ![67 2](https://user-images.githubusercontent.com/62317429/79837199-eda26580-8365-11ea-9711-d43c874d78c5.png)
 
 16. Menampilkan Data
+
 Tahap ini kita akan menampilkan detail data yang tersimpan. Pada tahap sebelumnya kita sudah membuat dialog untuk menampilkan data. Kita akan melakukan modifikasi kode agar data yang ditampilkan merupakan data yang sebenarnya. Ikuti langkah berikut:
 
 Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html.
@@ -308,6 +317,7 @@ Keempat, buka file detail-alamat.component.html dan sesuaikan kode menjadi seper
 ![71 2](https://user-images.githubusercontent.com/62317429/79837304-10347e80-8366-11ea-9c86-3a9060f9d083.png)
 
 17. Memperbarui Data
+
 Untuk memperbarui data, kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data. Lakukan langkah berikut:
 
 Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)).
@@ -331,6 +341,7 @@ SESUDAH
 ![74 E](https://user-images.githubusercontent.com/62317429/79837323-14609c00-8366-11ea-8006-4e7bd83fc474.png)
 
 18.  Menghapus data
+
 Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut:
 
 ![75](https://user-images.githubusercontent.com/62317429/79837327-1591c900-8366-11ea-9399-6efb43620c0f.png)
@@ -342,6 +353,7 @@ Pastikan proses sukses di cmd
 ![77](https://user-images.githubusercontent.com/62317429/79837332-175b8c80-8366-11ea-9783-c787e6625ca5.png)
 
 19. Mendistribusikan Aplikasi ke Website
+
 Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini:
 
 ng build --base-href ./
@@ -361,7 +373,7 @@ Buka localhost/buku-alamat
 ![812](https://user-images.githubusercontent.com/62317429/79837343-1a567d00-8366-11ea-844a-6c1aa99249e1.png)
 
 
-                                           “ ALHAMDULILLAH “
+                                           “ ALHAMDULILLAHIRABBIL'ALAMIIN “
 
 
 
