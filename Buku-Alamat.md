@@ -5,32 +5,43 @@
 2.Langkah kedua, buatlah project baru pada CMD dengan nama “buku-alamat”. Caranya buat perintah ng new buku-alamat. Perintah tersebut akan menghasilkan output would you like to add Angular routing?Y/N. maka ketik Y untuk melanjutkan. Selanjutnya akan muncul pertanyaan which stylesheet format would you like to use? Kemudian pilih pengaturan style desain menggunakan CSS. Sebelumnya pastikan perangkat computer atau laptop terhubung dengan internet. Tunggu sampai muncul pernyataan “ Packaged installed Successfully”
 ![1](https://user-images.githubusercontent.com/62317429/79836265-c8f9be00-8364-11ea-85bb-cf5c80289db7.png)
 
-3.	Selanjutnya masuk kedalam project Angular yang sudah dibuat dengan cara menuliskan perintah cd buku-alamat(nama project). Lalu tuliskan perintah ng serve untuk menjalankan project. Tunggu hingga muncul pernyataan “Compiled Success”
+3.Selanjutnya masuk kedalam project Angular yang sudah dibuat dengan cara menuliskan perintah cd buku-alamat(nama project). Lalu tuliskan perintah ng serve untuk menjalankan project. Tunggu hingga muncul pernyataan “Compiled Success”
 
 ![2](https://user-images.githubusercontent.com/62317429/79836305-d616ad00-8364-11ea-8246-1ade8dc657db.png)
 
-4.	Pada angular, ada beberapa struktur file dan fungsinya. Diantaranya :
+4.Pada angular, ada beberapa struktur file dan fungsinya. Diantaranya :
+
 •	e2e
+
 •	node_modules
+
 •	src
+
 •	app
+
  	app-routing-module.ts untuk mengatur navigasi
+
  	app.component.css untuk membuat style desain user interface
+
  	app.component.html untuk membuat desain user interface
+
  	app.component.spec.ts
+
  	app.component.ts untuk menuliskan perintah-perintah program termasuk algoritma.
+
  	App.module.ts file utama aplikasi untuk mengatur library-library yang digunakan termasuk mengatur routing dan component yang digunakan
-5.	Langkah berikutnya yaitu menambahkan material desain kedalam project angular dengan menuliskan perintah ng add @angular/material, kemudian akan muncul beberapa pertanyaan seperti
+
+5.Langkah berikutnya yaitu menambahkan material desain kedalam project angular dengan menuliskan perintah ng add @angular/material, kemudian akan muncul beberapa pertanyaan seperti
 •	Choose a prebuilt theme name, or custome for a custome theme: pilih Indigo/pink
 •	Set up global Angular material typography styles? Klik yes
 •	Set up browser animation for Angular Material? Klik yes
 ![3](https://user-images.githubusercontent.com/62317429/79836307-d7e07080-8364-11ea-8e85-e3ae22606d9b.png)
 
-6.	Keenam adalah menerapkan template dalam aplikasi. Untuk memasang beberapa komponen UI kedalam aplikasi ada beberapa langkah yang harus dilakukan. Diantaranya :
+6.Keenam adalah menerapkan template dalam aplikasi. Untuk memasang beberapa komponen UI kedalam aplikasi ada beberapa langkah yang harus dilakukan. Diantaranya :
 •	Masukkan module komponen material desain kedalam file app.module.ts seperti gambar dibawah ini
 ![4](https://user-images.githubusercontent.com/62317429/79836308-d8790700-8364-11ea-9d62-974d5e89c583.png)
 
-•	Masukkan komponen desain pada kedalam file app.component.html
+•Masukkan komponen desain pada kedalam file app.component.html
 ![5](https://user-images.githubusercontent.com/62317429/79836310-d8790700-8364-11ea-9d1c-6de24e5bbfcd.png)
 
 7.	Membuat Toolbar
