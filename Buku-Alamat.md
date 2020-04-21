@@ -5,11 +5,11 @@
 2.Langkah kedua, buatlah project baru pada CMD dengan nama “buku-alamat”. Caranya buat perintah ng new buku-alamat. Perintah tersebut akan menghasilkan output would you like to add Angular routing?Y/N. maka ketik Y untuk melanjutkan. Selanjutnya akan muncul pertanyaan which stylesheet format would you like to use? Kemudian pilih pengaturan style desain menggunakan CSS. Sebelumnya pastikan perangkat computer atau laptop terhubung dengan internet. Tunggu sampai muncul pernyataan “ Packaged installed Successfully”
 ![1](https://user-images.githubusercontent.com/62317429/79836265-c8f9be00-8364-11ea-85bb-cf5c80289db7.png)
 
-3.Selanjutnya masuk kedalam project Angular yang sudah dibuat dengan cara menuliskan perintah cd buku-alamat(nama project). Lalu tuliskan perintah ng serve untuk menjalankan project. Tunggu hingga muncul pernyataan “Compiled Success”
+3. Selanjutnya masuk kedalam project Angular yang sudah dibuat dengan cara menuliskan perintah cd buku-alamat(nama project). Lalu tuliskan perintah ng serve untuk menjalankan project. Tunggu hingga muncul pernyataan “Compiled Success”
 
 ![2](https://user-images.githubusercontent.com/62317429/79836305-d616ad00-8364-11ea-8246-1ade8dc657db.png)
 
-4.Pada angular, ada beberapa struktur file dan fungsinya. Diantaranya :
+4. Pada angular, ada beberapa struktur file dan fungsinya. Diantaranya :
 
 •	e2e
 
@@ -31,7 +31,7 @@
 
  	App.module.ts file utama aplikasi untuk mengatur library-library yang digunakan termasuk mengatur routing dan component yang digunakan
 
-5.Langkah berikutnya yaitu menambahkan material desain kedalam project angular dengan menuliskan perintah ng add 
+5. Langkah berikutnya yaitu menambahkan material desain kedalam project angular dengan menuliskan perintah ng add 
 @angular/material, kemudian akan muncul beberapa pertanyaan seperti
 
 •	Choose a prebuilt theme name, or custome for a custome theme: pilih Indigo/pink
@@ -41,7 +41,7 @@
 •	Set up browser animation for Angular Material? Klik yes
 ![3](https://user-images.githubusercontent.com/62317429/79836307-d7e07080-8364-11ea-8e85-e3ae22606d9b.png)
 
-6.Keenam adalah menerapkan template dalam aplikasi. Untuk memasang beberapa komponen UI kedalam aplikasi ada beberapa langkah yang harus dilakukan. Diantaranya :
+6. Keenam adalah menerapkan template dalam aplikasi. Untuk memasang beberapa komponen UI kedalam aplikasi ada beberapa langkah yang harus dilakukan. Diantaranya :
 
 •	Masukkan module komponen material desain kedalam file app.module.ts seperti gambar dibawah ini
 ![4](https://user-images.githubusercontent.com/62317429/79836308-d8790700-8364-11ea-9d62-974d5e89c583.png)
@@ -49,7 +49,7 @@
 •Masukkan komponen desain pada kedalam file app.component.html
 ![5](https://user-images.githubusercontent.com/62317429/79836310-d8790700-8364-11ea-9d1c-6de24e5bbfcd.png)
 
-7.	Membuat Toolbar
+7. Membuat Toolbar
 Sekarang kita akan tambahkan tombol Buat Alamat yang diletakkan pada sisi kanan Toolbar. Untuk membuatnya ikuti langkah berikut:
 
 •	Tambahkan CSS pada file app.component.css seperti gambar dibawah ini
@@ -67,7 +67,8 @@ Untuk mengetahui apakah langkah sukses, maka masuk pada localhost:4200, kemudian
 Setiap melakukan pengecekan pada localhost, pastikan proses pada CMD sukses. Jika terjadi error maka dapat dilihat pada cmd.
 ![10](https://user-images.githubusercontent.com/62317429/79836324-dadb6100-8364-11ea-8594-1cb7212391c9.png)
 
-8.	Card daftar alamat digunakan untuk menampilkan data alamat. Komponen yang digunakan adalah Card, List, Icon, dan Button.
+8. Membuat Card daftar alamat 
+digunakan untuk menampilkan data alamat. Komponen yang digunakan adalah Card, List, Icon, dan Button.
 
 •	Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
 ![11](https://user-images.githubusercontent.com/62317429/79836325-db73f780-8364-11ea-84db-addb63d7c4ce.png)
@@ -89,7 +90,7 @@ Pada app.component.html
 Kemudian cek pada localhost:4200
 ![16](https://user-images.githubusercontent.com/62317429/79836341-dfa01500-8364-11ea-88c7-794bbdb7c472.png)
 
-9.	Dialog Penambahan Alamat
+9. Dialog Penambahan Alamat
 
 •	Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts
 ![17](https://user-images.githubusercontent.com/62317429/79836345-e0d14200-8364-11ea-88a2-68a46aaf4f7c.png)
@@ -118,7 +119,7 @@ ng generate component tambah-alamat pada cmd
 Cek localhost, tampilannya akan seperti gambar dibawah
 ![24](https://user-images.githubusercontent.com/62317429/79836373-ea5aaa00-8364-11ea-8186-1634b9918c66.png)
 
-10.	Dialog Detail Alamat
+10. Dialog Detail Alamat
 Dialog detail alamat digunakan untuk menampilkan data alamat secara detail. Proses untuk membuat dialog detail alamat ini sama seperti saat membuat dialog tambah alamat. Perbedaannya hanyalah pada kode HTML pada dialog yang dibuat. Ikuti langkah berikut:
 •	Buat komponen baru dengan menuliskan perintah ng generate component detail-alamat pada cmd
 ![25](https://user-images.githubusercontent.com/62317429/79836376-ec246d80-8364-11ea-802f-6eb9344d9545.png)
@@ -176,7 +177,7 @@ Klik bagian list, kemudian pilih delete, sehingga akan muncul seperti gambar dib
 11. Membuat Dialog Edit Data
 Dialog edit data para prinsipnya sama dengan dialog membuat data baru. Oleh sebab itu kita akan memanfaatkan desain UI membuat data baru untuk keperluan edit data. Langkah teknis untuk melakukan hal tersebut akan kita bahas secara spesifik pada bagian edit data. Oleh sebab itu, menu EDIT pada list alamat akan kita kerjakan pada tahap selanjutnya.
 
-12. . Komunikasi Angular dengan Server
+12. Komunikasi Angular dengan Server
 Angular merupakan framework yang berorientasi pada perangkat klien seperti browser. Aplikasi angular dapat berjalan tanpa server, meskipun dapat juga berjalan pada server. Namun jika aplikasi yang kita buat memerlukan kemampuan untuk penyimpanan data secara online maka data-data tersebut harus tersedia pada server.
 Angular menyediakan modul agar aplikasi dapat berkomunikasi dengan server melalui HTTP. Kali ini kita akan membuat koneksi sederhana antara aplikasi Angular dengan server yang akan kita buat menggunakan PHP.
 
