@@ -327,18 +327,6 @@ File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan 
 Buka localhost/buku-alamat
 ![812](https://user-images.githubusercontent.com/62317429/79837343-1a567d00-8366-11ea-844a-6c1aa99249e1.png)
 
-20. Push ke localhost
-![813](https://user-images.githubusercontent.com/62317429/79837348-1aef1380-8366-11ea-8478-eb921c74f870.png)
-
-![814](https://user-images.githubusercontent.com/62317429/79837349-1b87aa00-8366-11ea-8a0b-94d3d102fd6a.png)
-
-![815](https://user-images.githubusercontent.com/62317429/79837350-1c204080-8366-11ea-9565-c3b7fb0068bf.png)
-
-![816](https://user-images.githubusercontent.com/62317429/79837352-1c204080-8366-11ea-9780-c11508c65875.png)
-
-![817](https://user-images.githubusercontent.com/62317429/79837355-1d516d80-8366-11ea-894b-75ccc0e05c7f.png)
-
-![818](https://user-images.githubusercontent.com/62317429/79837356-1d516d80-8366-11ea-8adc-327089127662.png)
 
                                            “ ALHAMDULILLAH “
 
