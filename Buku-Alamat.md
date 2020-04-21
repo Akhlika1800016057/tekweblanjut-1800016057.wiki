@@ -1,4 +1,5 @@
-Langkah langkah membuat buku alamat 
+                                    ** Langkah langkah membuat buku alamat **
+
 1.Sebelum membuat buku alamat menggunakan angular, pastikan node js dan Angular sudah terinstall pada computer atau laptop
 2.Langkah kedua, buatlah project baru pada CMD dengan nama “buku-alamat”. Caranya buat perintah ng new buku-alamat. Perintah tersebut akan menghasilkan output would you like to add Angular routing?Y/N. maka ketik Y untuk melanjutkan. Selanjutnya akan muncul pertanyaan which stylesheet format would you like to use? Kemudian pilih pengaturan style desain menggunakan CSS. Sebelumnya pastikan perangkat computer atau laptop terhubung dengan internet. Tunggu sampai muncul pernyataan “ Packaged installed Successfully”
 ![1](https://user-images.githubusercontent.com/62317429/79836265-c8f9be00-8364-11ea-85bb-cf5c80289db7.png)
